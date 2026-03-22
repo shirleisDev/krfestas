@@ -1,0 +1,11 @@
+
+
+@import "tailwindcss";
+
+@theme {
+  /* Definindo as cores personalizadas da Katia */
+  --color-kr-creme: #FDF9ED;
+  --color-kr-chocolate: #4E342E;
+  --color-kr-coral: #D32F2F;
+  --color-kr-ouro: #FFB300;
+}
